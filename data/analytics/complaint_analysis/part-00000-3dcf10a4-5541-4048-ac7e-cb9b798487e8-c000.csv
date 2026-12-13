@@ -1,0 +1,6 @@
+complaints,total_customers,avg_download_speed,avg_latency,avg_failed_sessions,avg_data_usage_gb
+0,8058,78.08,56.35,0.9,4.59
+1,12444,78.89,57.09,0.92,4.58
+2,7278,79.38,57.88,0.93,4.64
+3,2015,80.75,58.6,0.95,4.52
+4,205,73.8,59.96,1.03,4.98
