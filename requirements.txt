@@ -2,6 +2,3 @@ pandas
 numpy
 pyspark
 faker
-matplotlib
-seaborn
-jupyter

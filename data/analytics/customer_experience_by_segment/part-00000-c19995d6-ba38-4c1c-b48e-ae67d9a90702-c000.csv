@@ -1,4 +1,0 @@
-customer_segment,total_customers,avg_data_usage_gb,avg_download_speed,avg_latency,total_failed_sessions,total_complaints,poor_experience_pct
-Business,1478,4.71,77.51,57.09,1402,1707,25.37
-Postpaid,6078,4.62,76.84,57.18,5547,6814,24.27
-Prepaid,22444,4.58,79.52,57.22,20612,25344,23.89
